@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "asrt1",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "6c266257-5edc-47c5-b9d5-98efc84fb1df",
+			"database_name": "asrt1"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
